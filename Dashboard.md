@@ -147,3 +147,7 @@ whole page. Existing responsive breakpoints stack panels on smaller screens;
 table scrolling remains inside panels, and dialogs remain capped to usable
 viewport-fitting widths. This changes presentation only: monitoring, filters,
 configuration, refresh and pause behavior are unchanged.
+
+The Alerts tab's **Recent security alerts** table expands vertically to show all
+loaded matching rows (up to 200). Use normal page scrolling rather than a nested
+vertical scrollbar; horizontal scrolling remains available on narrow screens.
