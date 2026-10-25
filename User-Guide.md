@@ -1,0 +1,22 @@
+[Home](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Home) › User guide
+
+# User guide
+
+Use this section to understand what you are seeing and how to investigate it.
+Overview summarizes Wi-Fi activity and shared alerts. Reporting and Devices are
+Wi-Fi views; BLE has its own tab to the right of Devices. Configuration and
+Status are available from every tab. Counts are filtered observations, not exact
+inventories or proof of an attack.
+
+## Subpages
+
+- [Dashboard and navigation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Dashboard)
+- [Wi-Fi monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Wi-Fi-Monitoring)
+- [Bluetooth Low Energy monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring)
+- [Alerts and detection](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Alerts-and-Detection)
+- [Addresses and vendor details](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/MAC-and-Vendor-Details)
+- [Frequently asked questions](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/FAQ)
+
+## Related sections
+
+[Getting started](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Getting-Started) · [Configuration](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Configuration) · [Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations) · [Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference) · [Development](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Development)

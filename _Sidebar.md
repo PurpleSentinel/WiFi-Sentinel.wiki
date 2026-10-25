@@ -1,0 +1,32 @@
+# [WiFi Sentinel](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Home)
+
+- **[Getting started](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Getting-Started)**
+  - [Quick start](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Quick-Start)
+  - [Hardware and coverage](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Hardware)
+  - [Raspberry Pi setup](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Raspberry-Pi-Setup)
+  - [Fedora development setup](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Fedora-Setup)
+  - [Build and flash firmware](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Firmware)
+- **[User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide)**
+  - [Dashboard and navigation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Dashboard)
+  - [Wi-Fi monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Wi-Fi-Monitoring)
+  - [Bluetooth Low Energy monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring)
+  - [Alerts and detection](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Alerts-and-Detection)
+  - [Addresses and vendor details](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/MAC-and-Vendor-Details)
+  - [Frequently asked questions](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/FAQ)
+- **[Configuration](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Configuration)**
+  - [Settings and runtime controls](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Configuration-Reference)
+  - [Configuration recipes](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Configuration-Recipes)
+- **[Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations)**
+  - [Health, retention and troubleshooting](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations-Runbook)
+  - [Upgrades and releases](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Upgrades-and-Releases)
+  - [Security and privacy](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Security-and-Privacy)
+- **[Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference)**
+  - [Architecture and data flow](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Architecture)
+  - [USB protocol and HTTP API](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Protocol-and-API)
+  - [Validation and known limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Validation)
+  - [Roadmap](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Roadmap)
+  - [Glossary](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Glossary)
+- **[Development](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Development)**
+  - [Contributing and testing](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Contributing)
+  - [Upstream references](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Upstream-References)
+  - [Vendor data provenance](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Vendor-Data)
