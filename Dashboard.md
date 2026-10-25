@@ -151,3 +151,18 @@ configuration, refresh and pause behavior are unchanged.
 The Alerts tab's **Recent security alerts** table expands vertically to show all
 loaded matching rows (up to 200). Use normal page scrolling rather than a nested
 vertical scrollbar; horizontal scrolling remains available on narrow screens.
+
+## Compact BSSID contexts in Devices
+
+The Devices table uses bounded, proportional columns instead of letting long
+address lists determine its width. MAC links stay readable, other long values
+wrap, and last-seen date/time appear on separate lines. Desktop table width
+follows the panel; narrow screens retain a bounded, horizontally scrollable
+1100px table instead of an ever-expanding row.
+
+**BSSID contexts** previews the first two addresses vertically. Longer lists have
+a **View all N** button opening a searchable dialog containing every observed
+context. Addresses remain clickable and retained alert sources remain red. The
+list is a snapshot of the selected row's 24-hour contexts, not verified connection
+history. Closing the dialog restores focus to its action, or Devices if a live
+refresh replaced that row. Search does not change monitoring or detector policy.
