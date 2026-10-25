@@ -133,3 +133,17 @@ stale, missing and out-of-range cases. See [explorer](https://github.com/PurpleS
 Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/DASHBOARD.md). Post-v1.2 enhancements are marked separately.
 
 Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [Wi-Fi monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Wi-Fi-Monitoring)
+
+## Full-width responsive layout
+
+The dashboard uses the full available page width rather than a 1460px centred
+container. Header, navigation and content share responsive side gutters of
+18–36px. Tables, summary cards, charts and the BLE advertiser workspace expand
+with the viewport; Wi-Fi role evidence and BLE label/evidence columns can use
+more space on wide screens.
+
+Long explanatory paragraphs retain local readable widths without limiting the
+whole page. Existing responsive breakpoints stack panels on smaller screens;
+table scrolling remains inside panels, and dialogs remain capped to usable
+viewport-fitting widths. This changes presentation only: monitoring, filters,
+configuration, refresh and pause behavior are unchanged.

@@ -116,3 +116,10 @@ Red address links continue to mean retained alert-source association, not guilt.
 Development documentation for post-v1.2 issues #28/#29. These enhancements are not in the original v1.2.0 archive.
 
 Previous: [Bluetooth Low Energy monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring) · Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [Approximate BLE distance curve](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging)
+
+## Full-width dashboard
+
+The advertiser table and selected workspace now expand with the browser width,
+using shared 18–36px side gutters. Evidence and the larger RSSI plot remain side
+by side on desktop and stack on narrow screens. Tables scroll within panels;
+explanatory paragraphs keep local readable widths. See [dashboard layout](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Dashboard#full-width-responsive-layout).
