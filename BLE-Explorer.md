@@ -123,3 +123,23 @@ The advertiser table and selected workspace now expand with the browser width,
 using shared 18–36px side gutters. Evidence and the larger RSSI plot remain side
 by side on desktop and stack on narrow screens. Tables scroll within panels;
 explanatory paragraphs keep local readable widths. See [dashboard layout](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Dashboard#full-width-responsive-layout).
+
+## Unique devices metric
+
+The BLE summary adds **Unique devices**, styled like **Capture Freshness**. Its
+24-hour value counts distinct **(address, address_type)** pairs across all
+retained observations and monitoring sensors. Repeated reports and sightings
+of the same pair by multiple sensors count once; public and random types remain
+distinct. It is independent of table search, filtering, sorting and the 200-row
+visible cap.
+
+This differs from **Advertiser identities**, which counts sensor/address/type
+combinations. Both are observation metrics, not exact physical-device counts:
+private addresses rotate, addresses can be reused/spoofed, and capture can miss
+reports. No names, aliases, company IDs or RSSI are used to merge addresses.
+The card's footer and tooltip make these limits explicit.
+
+The card refreshes with the BLE view, freezes with Pause and preserves its last
+value with the normal stale/error notice if refresh fails. An empty 24-hour
+observation window produces 0. Four cards fit wide screens, two columns are used
+on intermediate screens and one column on small mobile displays.
