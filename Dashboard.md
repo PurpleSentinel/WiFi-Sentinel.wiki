@@ -166,3 +166,7 @@ context. Addresses remain clickable and retained alert sources remain red. The
 list is a snapshot of the selected row's 24-hour contexts, not verified connection
 history. Closing the dialog restores focus to its action, or Devices if a live
 refresh replaced that row. Search does not change monitoring or detector policy.
+
+The Devices table also expands vertically for all loaded rows (up to 200), using
+normal page scrolling rather than a height-constrained inner box. Narrow screens
+retain horizontal table scrolling within the panel.
