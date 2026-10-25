@@ -170,3 +170,17 @@ refresh replaced that row. Search does not change monitoring or detector policy.
 The Devices table also expands vertically for all loaded rows (up to 200), using
 normal page scrolling rather than a height-constrained inner box. Narrow screens
 retain horizontal table scrolling within the panel.
+
+## Devices column sorting
+
+Each Devices column heading has small up/down arrows. Select a heading to sort
+ascending; select it again for descending. The active arrow is highlighted and
+assistive technology receives the column's `aria-sort` state. Heading buttons
+support keyboard activation. Sorting persists across refreshes, role filters and
+tab changes, and works on frozen rows while updates are paused.
+
+Frames sort numerically, last-seen values chronologically, BSSID contexts by
+count, channels by numeric sequence, and other columns by their displayed text
+or lists. Ties use MAC address for deterministic ordering. Sorting applies to the
+currently loaded rows (up to the most recent 200 for the role filter), not every
+retained database identity; the status line makes this scope explicit.
