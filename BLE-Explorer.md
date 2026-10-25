@@ -127,14 +127,14 @@ explanatory paragraphs keep local readable widths. See [dashboard layout](https:
 ## Unique devices metric
 
 The BLE summary adds **Unique devices**, styled like **Capture Freshness**. Its
-24-hour value counts distinct **(address, address_type)** pairs across all
-retained observations and monitoring sensors. Repeated reports and sightings
-of the same pair by multiple sensors count once; public and random types remain
-distinct. It is independent of table search, filtering, sorting and the 200-row
+24-hour value counts distinct **MAC addresses only** across all retained
+observations, sensors and address types. Repeated reports of the same MAC count
+once, including sightings from different sensors or as both public and random. It is independent of table search, filtering, sorting and the 200-row
 visible cap.
 
 This differs from **Advertiser identities**, which counts sensor/address/type
-combinations. Both are observation metrics, not exact physical-device counts:
+combinations. The two values can legitimately match when every MAC has only one
+sensor/type combination in the retained window. Both are observation metrics, not exact physical-device counts:
 private addresses rotate, addresses can be reused/spoofed, and capture can miss
 reports. No names, aliases, company IDs or RSSI are used to merge addresses.
 The card's footer and tooltip make these limits explicit.
