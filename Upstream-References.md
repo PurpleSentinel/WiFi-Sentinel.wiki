@@ -49,8 +49,19 @@ Project behavior, supported legacy advertisements, raw-data interpretation and
 numeric company identifiers are documented in [BLE monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring). The
 local MAC prefix registry is not a Bluetooth company-identifier dataset.
 
+## Readable BLE identifiers
+
+- [Bluetooth SIG Assigned Numbers](https://www.bluetooth.com/specifications/assigned-numbers/) links the official registry sources and notices.
+- [Official company identifier YAML](https://bitbucket.org/bluetooth-SIG/public/raw/HEAD/assigned_numbers/company_identifiers/company_identifiers.yaml).
+- [Official standard service UUID YAML](https://bitbucket.org/bluetooth-SIG/public/raw/HEAD/assigned_numbers/uuids/service_uuids.yaml).
+
+The explorer's offline snapshot records retrieval time and source digests.
+Registry facts are separate from MAC registration and device/owner identity.
+The RSSI distance curve is the documented mathematical model in [ranging](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging),
+not a physical accuracy claim derived from those identifier registries.
+
 ---
 
-Based on the [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/REFERENCES.md).
+Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/REFERENCES.md). Post-v1.2 enhancements are marked separately.
 
 Previous: [Contributing and testing](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Contributing) · Section: [Development](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Development) · Next: [Vendor data provenance](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Vendor-Data)

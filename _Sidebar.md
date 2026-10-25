@@ -10,6 +10,8 @@
   - [Dashboard and navigation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Dashboard)
   - [Wi-Fi monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Wi-Fi-Monitoring)
   - [Bluetooth Low Energy monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring)
+  - [BLE explorer and readable labels](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer)
+  - [Approximate BLE distance curve](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging)
   - [Alerts and detection](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Alerts-and-Detection)
   - [Addresses and vendor details](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/MAC-and-Vendor-Details)
   - [Frequently asked questions](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/FAQ)

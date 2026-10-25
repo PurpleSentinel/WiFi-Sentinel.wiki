@@ -96,8 +96,16 @@ concurrent monitoring. Separate sensors are needed for dependable simultaneous
 coverage. See [BLE configuration, limits and interpretation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring) and
 [measured validation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Validation).
 
+## Collector-side BLE explorer additions
+
+Post-v1.2 identification/layout and RSSI-curve enhancements require an updated
+collector/dashboard, not a new sensor image or host Bluetooth stack. Preserve
+the current USB device, Wi-Fi channel and Pi network configuration. Review
+[BLE explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer) and [approximate ranging](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging).
+No physical calibration accuracy or new RF capability is implied.
+
 ---
 
-Based on the [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/firmware/README.md).
+Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/firmware/README.md). Post-v1.2 enhancements are marked separately.
 
 Previous: [Fedora development setup](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Fedora-Setup) · Section: [Getting started](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Getting-Started)

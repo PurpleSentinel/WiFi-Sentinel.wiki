@@ -9,7 +9,10 @@ WiFi Sentinel is a passive wireless observation product built around an
 Wi-Fi management frames and optional Bluetooth Low Energy advertisements, stores
 local evidence and alerts, and provides a browser dashboard.
 
-This wiki documents **Release 1.2 / v1.2.0**. The tested sensor is ESP32-C6 QFN40
+This wiki documents **Release 1.2 / v1.2.0**, plus the explicitly marked
+post-v1.2 **BLE explorer and RSSI curve** enhancements for #28/#29. These additions
+are implemented in the updated collector/dashboard but are not in the original
+v1.2.0 source archive. The tested sensor is ESP32-C6 QFN40
 revision v0.0, connected by native USB Serial/JTAG to a Raspberry Pi 4 Model B
 Rev 1.2. Its exact commercial PCB/antenna remains unidentified. The C6 monitors
 2.4 GHz Wi-Fi only; the separate C5/5 GHz code path remains unvalidated.
@@ -27,7 +30,7 @@ Rev 1.2. Its exact commercial PCB/antenna remains unidentified. The C6 monitors
 
 ## What the product does
 
-| Area | Included in v1.2 |
+| Area | Functionality and version |
 |---|---|
 | Wi-Fi | Fixed-channel management-frame metadata, sampled beacons/probe responses, authentication/association and disconnect observations |
 | BLE | Optional passive legacy LE 1M advertisements, names, services, manufacturer/service data and raw advertising bytes |
@@ -35,6 +38,8 @@ Rev 1.2. Its exact commercial PCB/antenna remains unidentified. The C6 monitors
 | Dashboard | **Overview → Alerts → Reporting → Devices → BLE**, plus Configuration and Status dialogs |
 | Storage | Local SQLite, scheduled retention, independent BLE caps and bounded BLE caches |
 | Device details | Evidence-based Wi-Fi roles, clickable addresses, vendor registration and privacy-aware BLE details |
+| Post-v1.2 BLE explorer | Readable SIG company/service labels, protected aliases/notes and search/filter/sort controls |
+| Post-v1.2 RSSI curve | Per-identity model/reference controls, raw/median estimates and explicit approximate/uncalibrated labels |
 
 The sensor reports through **USB**, so it does not need to join the monitored
 Wi-Fi network. The Pi can serve the dashboard over Ethernet while the USB sensor
@@ -68,6 +73,8 @@ you need. Read [Security and privacy](https://github.com/PurpleSentinel/WiFi-Sen
 - [Dashboard and navigation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Dashboard)
 - [Wi-Fi monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Wi-Fi-Monitoring)
 - [Bluetooth Low Energy monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring)
+- [BLE explorer and readable labels](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer)
+- [Approximate BLE distance curve](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging)
 - [Alerts and detection](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Alerts-and-Detection)
 - [Addresses and vendor details](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/MAC-and-Vendor-Details)
 - [Frequently asked questions](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/FAQ)

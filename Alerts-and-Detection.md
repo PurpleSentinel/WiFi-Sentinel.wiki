@@ -98,8 +98,16 @@ in **BLE** after Devices. A match is not proof of an attack, manufacturer or
 physical-device identity. Tune observation filters, cooldown and retention using
 [BLE settings](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring), accounting for address rotation and shared-radio losses.
 
+## Explorer evidence is distinct from alert evidence
+
+Readable company/service labels, operator aliases and an RSSI model do not add
+new detection rules. The BLE-alert filter refers to retained BLE matches for the
+same sensor/address/type. Existing red source-address highlighting still applies
+across views. An approximate distance, familiar name or known company identifier
+must not be treated as proof of an actor or event. See [explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer).
+
 ---
 
-Based on the [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/DETECTION.md).
+Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/DETECTION.md). Post-v1.2 enhancements are marked separately.
 
-Previous: [Bluetooth Low Energy monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring) · Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [Addresses and vendor details](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/MAC-and-Vendor-Details)
+Previous: [Approximate BLE distance curve](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging) · Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [Addresses and vendor details](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/MAC-and-Vendor-Details)

@@ -130,8 +130,16 @@ best effort. The existing collector supports one live USB input. For reliable
 simultaneous coverage, use separate sensors/collectors. See [BLE monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring)
 and [operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations-Runbook) for privacy, limits and troubleshooting.
 
+## Collector-side BLE explorer additions
+
+Post-v1.2 identification/layout and RSSI-curve enhancements require an updated
+collector/dashboard, not a new sensor image or host Bluetooth stack. Preserve
+the current USB device, Wi-Fi channel and Pi network configuration. Review
+[BLE explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer) and [approximate ranging](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging).
+No physical calibration accuracy or new RF capability is implied.
+
 ---
 
-Based on the [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/FEDORA_SETUP.md).
+Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/FEDORA_SETUP.md). Post-v1.2 enhancements are marked separately.
 
 Previous: [Raspberry Pi setup](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Raspberry-Pi-Setup) · Section: [Getting started](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Getting-Started) · Next: [Build and flash firmware](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Firmware)

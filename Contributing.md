@@ -29,8 +29,19 @@ Update [BLE documentation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/
 validation log when behavior changes. Refresh checksums for changed files while
 preserving archive entries whose files are absent.
 
+## BLE explorer and ranging checks
+
+Maintain strict sensor/address/type separation for labels, samples and model
+settings. Label edits use the existing configuration authorization; raw/unknown
+identifiers and provenance must remain visible. Use the reviewed SIG refresh
+script and keep upstream attribution. Browser checks cover exact log-distance
+fixtures, medians, out-of-range/stale/missing data, aliases, filters, safe text,
+pause and mobile behavior. Mathematical correctness is not RF distance validation.
+Update [explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer), [ranging](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging) and wiki
+pages when UI or model semantics change.
+
 ---
 
-Based on the [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/CONTRIBUTING.md).
+Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/CONTRIBUTING.md). Post-v1.2 enhancements are marked separately.
 
 Section: [Development](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Development) · Next: [Upstream references](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Upstream-References)

@@ -43,8 +43,18 @@
 
 Frame injection, deauth transmission, password guessing, automatic disconnects, covert collection, or network disruption. This is an observation and detection platform.
 
+## Implemented after Release 1.2
+
+- #29: evidence-based BLE labels, offline SIG company/service names, protected
+  aliases/notes and an improved searchable/filterable explorer.
+- #28: a selected-identity RSSI distance-decay plot, session calibration/model
+  controls and median/raw estimates with explicit uncertainty/freshness labels.
+
+Physical ranging calibration/accuracy experiments, identity continuity across
+rotating addresses and extended-advertisement decoding remain outside this work.
+
 ---
 
-Based on the [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/ROADMAP.md).
+Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/ROADMAP.md). Post-v1.2 enhancements are marked separately.
 
 Previous: [Validation and known limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Validation) · Section: [Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference) · Next: [Glossary](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Glossary)

@@ -96,7 +96,10 @@ not every advertisement transmitted in the area.
   observations; BLE data is fetched only while its tab is active.
 - **Alerts** includes `ble_match` alerts and exports them with `protocol:ble`.
   Wi-Fi channel and BSSID are null for BLE. Alert source addresses are red.
-- Click a BLE advertiser to see raw advertisement hex, local name, service UUIDs,
+- Select an advertiser label to open evidence, protected aliases/notes and the
+  [RSSI distance model](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging). Search/filter/sort apply before the result cap;
+  raw recent advertisements are secondary expandable sections. See [explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer).
+- Click a BLE address to see raw advertisement hex, local name, service UUIDs,
   manufacturer/service data, RSSI, sensor and timestamps. Random BLE addresses
   never initiate a MAC vendor lookup; public addresses can use the existing
   registration lookup. Bluetooth company IDs label advertisement data and are
@@ -133,8 +136,17 @@ no RF traffic and has no physical-device identity. Alert rules remain disabled
 unless configured. Existing settings for that temporary database override its
 environment defaults, just as in normal operation.
 
+## Identification and approximate ranging enhancements
+
+Post-v1.2 collector/UI work for #28/#29 adds the [BLE explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer)
+and [RSSI distance curve](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging). Company/service names use an offline
+attributed SIG snapshot; unknown identifiers remain numeric. Aliases/notes are
+key-protected, persist per sensor/address/type and do not follow address rotation.
+Model settings are session-only and per identity. Range estimates, name claims
+and company IDs are not evidence of physical identity or precise location.
+
 ---
 
-Based on the [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/BLE.md).
+Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/BLE.md). Post-v1.2 enhancements are marked separately.
 
-Previous: [Wi-Fi monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Wi-Fi-Monitoring) · Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [Alerts and detection](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Alerts-and-Detection)
+Previous: [Wi-Fi monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Wi-Fi-Monitoring) · Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [BLE explorer and readable labels](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer)

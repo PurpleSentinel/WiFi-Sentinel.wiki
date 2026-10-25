@@ -83,8 +83,16 @@ C6, but controlled-device identity verification and long RF soak tests remain
 outstanding. Do not infer support for extended advertisements, Bluetooth Classic
 or untested C5 BLE hardware. See [BLE limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring) and [validation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Validation).
 
+## Collector-side BLE explorer additions
+
+Post-v1.2 identification/layout and RSSI-curve enhancements require an updated
+collector/dashboard, not a new sensor image or host Bluetooth stack. Preserve
+the current USB device, Wi-Fi channel and Pi network configuration. Review
+[BLE explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer) and [approximate ranging](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging).
+No physical calibration accuracy or new RF capability is implied.
+
 ---
 
-Based on the [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/HARDWARE.md).
+Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/HARDWARE.md). Post-v1.2 enhancements are marked separately.
 
 Previous: [Quick start](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Quick-Start) · Section: [Getting started](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Getting-Started) · Next: [Raspberry Pi setup](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Raspberry-Pi-Setup)

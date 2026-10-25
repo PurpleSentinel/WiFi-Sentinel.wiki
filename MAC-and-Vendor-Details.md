@@ -118,8 +118,18 @@ company IDs identify the namespace of advertised manufacturer data; this MAC
 snapshot is not a Bluetooth company registry. No device model, ownership or
 persistent physical identity is inferred. See [BLE interpretation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring).
 
+## Readable BLE identification
+
+The [explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer) supplements BLE evidence with an independent
+offline Bluetooth SIG company/service registry. It does not reuse the MAC-prefix
+snapshot for these identifiers. Display-label priority is operator alias,
+advertised name, known service, known company and explicit unnamed fallback.
+Every label has provenance; model/owner identity remains unverified. Random
+address subtypes describe their format, not a hardware vendor. Ranging inputs
+are scoped to the same sensor/address/type and never imply identity continuity.
+
 ---
 
-Based on the [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/MAC_LOOKUP.md).
+Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/MAC_LOOKUP.md). Post-v1.2 enhancements are marked separately.
 
 Previous: [Alerts and detection](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Alerts-and-Detection) · Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [Frequently asked questions](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/FAQ)
