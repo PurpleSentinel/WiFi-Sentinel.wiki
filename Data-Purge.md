@@ -132,3 +132,7 @@ with a trusted LAN or authenticated TLS proxy. The write key does not protect
 reads. Do not put keys in URLs or logs.
 
 Previous: [System](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/System) · Next: [Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations-Runbook)
+
+## Automatic retention controls
+
+**Configuration → Retention** sets ongoing Wi-Fi/BLE age limits, automatic age deletion, interval and BLE record cap. A read-only preview shows UTC cutoffs before a key-protected save; shorter limits require typed confirmation. See [Automatic retention: policy, status, API and limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Automatic-Retention).

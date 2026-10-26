@@ -362,3 +362,7 @@ Previous: [USB protocol and HTTP API](https://github.com/PurpleSentinel/WiFi-Sen
 **System → Purge** opens a separate one-time deletion workflow. It previews selected categories and UTC cutoffs, requires the configuration key and typed confirmation, and reports batch progress. Preview is read-only; deletion is permanent. See [Data purge: controls, API, backup and recovery](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Data-Purge).
 
 Purge validation on the Raspberry Pi 4 used an isolated 100,000-row database: preview 0.058 s, purge 6.322 s, 202 concurrent frames preserved, maximum measured ingest call 0.020 s. These are fixture measurements, not guarantees. Production verification uses preview only.
+
+## Automatic retention controls
+
+**Configuration → Retention** sets ongoing Wi-Fi/BLE age limits, automatic age deletion, interval and BLE record cap. A read-only preview shows UTC cutoffs before a key-protected save; shorter limits require typed confirmation. See [Automatic retention: policy, status, API and limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Automatic-Retention).

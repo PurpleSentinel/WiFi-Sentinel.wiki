@@ -100,3 +100,7 @@ Previous: [Dashboard](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Dashb
 ## Purge history
 
 Choose **Purge** inside System for the [configurable age-based workflow](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Data-Purge), including preview, permanent-deletion confirmation and batch cancellation.
+
+## Automatic retention controls
+
+**Configuration → Retention** sets ongoing Wi-Fi/BLE age limits, automatic age deletion, interval and BLE record cap. A read-only preview shows UTC cutoffs before a key-protected save; shorter limits require typed confirmation. See [Automatic retention: policy, status, API and limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Automatic-Retention).

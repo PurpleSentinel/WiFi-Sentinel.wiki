@@ -18,6 +18,7 @@
   - [Addresses and vendor details](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/MAC-and-Vendor-Details)
   - [Frequently asked questions](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/FAQ)
 - **[Configuration](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Configuration)**
+  - [Automatic retention](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Automatic-Retention)
   - [Settings and runtime controls](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Configuration-Reference)
   - [Configuration recipes](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Configuration-Recipes)
 - **[Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations)**
