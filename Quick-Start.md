@@ -2,13 +2,13 @@
 
 # Quick start
 
-## 1. Get Release 1.2
+## 1. Get Release 1.3
 
 Use Python **3.10+**, Git and a virtual environment. This starts a software-only
 Wi-Fi demonstration and does not open a sensor port or transmit RF.
 
 ```bash
-git clone --branch v1.2.0 https://github.com/PurpleSentinel/WiFi-Sentinel.git wifi-sentinel
+git clone --branch v1.3.0 https://github.com/PurpleSentinel/WiFi-Sentinel.git wifi-sentinel
 cd wifi-sentinel/collector
 python3 -m venv .venv
 source .venv/bin/activate

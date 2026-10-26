@@ -33,13 +33,13 @@ If you already have ESP-IDF installed, simply source its `export.sh` in each new
 ## 3. Clone the released source
 
 ```bash
-git clone --branch v1.2.0 https://github.com/PurpleSentinel/WiFi-Sentinel.git wifi-sentinel
+git clone --branch v1.3.0 https://github.com/PurpleSentinel/WiFi-Sentinel.git wifi-sentinel
 cd wifi-sentinel
 ```
 
 The release checkout is detached at its tag. For development, create a feature
 branch before committing. Repository source archives can also be downloaded from
-[Release 1.2](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.2.0); extract them and enter the resulting directory.
+[Release 1.3](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.3.0); extract them and enter the resulting directory.
 
 ## 4. Build firmware
 
@@ -132,7 +132,7 @@ and [operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations
 
 ## Collector-side BLE explorer additions
 
-Post-v1.2 identification/layout and RSSI-curve enhancements require an updated
+Release 1.3 identification/layout and RSSI-curve enhancements require the 1.3
 collector/dashboard, not a new sensor image or host Bluetooth stack. Preserve
 the current USB device, Wi-Fi channel and Pi network configuration. Review
 [BLE explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer) and [approximate ranging](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging).
@@ -140,6 +140,6 @@ No physical calibration accuracy or new RF capability is implied.
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/FEDORA_SETUP.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/docs/FEDORA_SETUP.md).
 
 Previous: [Raspberry Pi setup](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Raspberry-Pi-Setup) · Section: [Getting started](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Getting-Started) · Next: [Build and flash firmware](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Firmware)

@@ -2,7 +2,7 @@
 
 # System health and database information
 
-Available in the current development checkout after v1.2.0; not included in the original v1.2.0 release archive.
+Included in Release 1.3.0; absent from the original v1.2.0 archive.
 
 Choose **System**, between **Configuration** and **Status**, from any dashboard tab.
 The dialog reads once on opening, offers **Refresh system**, and refreshes every
@@ -60,8 +60,7 @@ version. The collector currently does not track an application schema version
 are different from free disk space. WAL can temporarily increase total footprint.
 File sizes and SQL metadata are separate snapshots and may differ during writes.
 
-Retention shows effective Wi-Fi and BLE days, the BLE record cap per table, the
-one-hour BLE dashboard window, and the 60-second cleanup interval. The display
+Retention shows effective Wi-Fi and BLE hours, automatic age deletion, the BLE record cap per table, the one-hour BLE dashboard window, and the configured cleanup interval. The display
 window does not delete retained history. Record caps and cleanup cadence mean
 retention is a policy rather than a promise that exactly that many days remain.
 

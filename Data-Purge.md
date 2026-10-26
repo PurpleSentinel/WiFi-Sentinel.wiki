@@ -1,6 +1,6 @@
 [Home](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Home) › [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) › Data purge
 
-Available in the development checkout after v1.2.0; not in the original release archive.
+Included in Release 1.3.0; absent from the original v1.2.0 archive.
 
 # Purge history
 

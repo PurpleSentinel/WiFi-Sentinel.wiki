@@ -56,7 +56,7 @@ RF/driver/USB loss or guarantee every varying SSID payload from one BSSID is see
 ## Collector components
 
 - `models.py` validates wire framing/version/addresses/channel/rssi/subtypes.
-- `engine.py` owns a single lock for deterministic ordering, detector and DB inserts. A dedicated retention worker attempts cleanup every 60 seconds independently of serial traffic, using the same lock for policy consistency. The web lifespan stops and joins workers before closing SQLite.
+- `engine.py` owns a single lock for deterministic ordering, detector and DB inserts. A dedicated retention worker checks cleanup on the configured interval independently of serial traffic, using the same lock for policy consistency and bounded per-table batches. The web lifespan stops and joins workers before closing SQLite.
 - `detection.py` observes sliding windows keyed by sensor + BSSID + channel + category. Rules are detection heuristics; they do not authenticate transmitter identity.
 - `storage.py` uses SQLite WAL and a lock. No external brokers/database needed for a single sensor. Serialized writes simplify correctness for modest telemetry volume.
 - `webapp.py` serves dashboard data, a Status dialog, and key-protected configuration writes with same-origin checks.
@@ -123,7 +123,7 @@ changes or active ranging are introduced. See [explorer](https://github.com/Purp
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/ARCHITECTURE.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/docs/ARCHITECTURE.md).
 
 Section: [Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference) · Next: [USB protocol and HTTP API](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Protocol-and-API)
 

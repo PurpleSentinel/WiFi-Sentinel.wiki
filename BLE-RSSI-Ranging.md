@@ -2,7 +2,7 @@
 
 # Approximate BLE distance curve
 
-Implemented after Release 1.2 for issue #28, alongside the
+Included in Release 1.3 for issue #28, alongside the
 [BLE advertiser explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer). No new RF transmission or firmware
 feature is required. This plot is an illustrative propagation model, **not
 precise ranging, location tracking or authenticated device identification**.
@@ -93,6 +93,6 @@ No controlled RF calibration or independent ranging experiment is claimed.
 
 ---
 
-Development documentation for post-v1.2 issues #28/#29. These enhancements are not in the original v1.2.0 archive.
+Included in Release 1.3.0; absent from the original v1.2.0 archive.
 
 Previous: [BLE explorer and readable labels](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer) · Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [Alerts and detection](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Alerts-and-Detection)

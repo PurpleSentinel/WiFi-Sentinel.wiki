@@ -119,7 +119,7 @@ empty. Check Configuration and Status. See [BLE setup and limits](https://github
 
 ### Advertiser explorer and curve
 
-Post-v1.2 #28/#29 improvements add readable labels, offline company/service names,
+Release 1.3 #28/#29 improvements include readable labels, offline company/service names,
 public/random subtype indicators, search, address/alert filters and sorting.
 Select a label or identity selector for evidence, operator labels and the
 approximate distance-decay plot. Raw observations remain available in secondary
@@ -130,7 +130,7 @@ stale, missing and out-of-range cases. See [explorer](https://github.com/PurpleS
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/DASHBOARD.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/docs/DASHBOARD.md).
 
 Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [Wi-Fi monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Wi-Fi-Monitoring)
 

@@ -2,8 +2,7 @@
 
 # BLE explorer and readable labels
 
-Implemented for issues #28/#29 after Release 1.2; these enhancements are not in
-the original v1.2.0 source archive. The existing C6 firmware is sufficient: this
+Implemented for issues #28/#29 and included in Release 1.3.0. These enhancements were absent from the original v1.2.0 source archive. The existing C6 firmware is sufficient: this
 is a collector/dashboard update and does not change radio or Pi network settings.
 
 ## Layout and investigation workflow
@@ -113,7 +112,7 @@ Red address links continue to mean retained alert-source association, not guilt.
 
 ---
 
-Development documentation for post-v1.2 issues #28/#29. These enhancements are not in the original v1.2.0 archive.
+Included in Release 1.3.0; absent from the original v1.2.0 archive.
 
 Previous: [Bluetooth Low Energy monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring) · Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [Approximate BLE distance curve](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging)
 

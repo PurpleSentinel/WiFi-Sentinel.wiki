@@ -84,7 +84,7 @@ re-reporting/re-alerting. Sensor rate limits remain active independently.
 The record cap applies separately to BLE observations and BLE alerts. When a cap
 is exceeded, the oldest batch is removed, leaving about 90% of the cap to avoid
 expensive trimming on each insert. Time retention also runs at startup, policy
-changes and every 60 seconds while idle. SQLite can reuse deleted pages; file
+changes and on the configured schedule (default 60 seconds) while idle when automatic age deletion is enabled. SQLite can reuse deleted pages; file
 size does not immediately shrink. Counts reflect retained, filtered observations,
 not every advertisement transmitted in the area.
 
@@ -138,7 +138,7 @@ environment defaults, just as in normal operation.
 
 ## Identification and approximate ranging enhancements
 
-Post-v1.2 collector/UI work for #28/#29 adds the [BLE explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer)
+Release 1.3 collector/UI work for #28/#29 includes the [BLE explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer)
 and [RSSI distance curve](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging). Company/service names use an offline
 attributed SIG snapshot; unknown identifiers remain numeric. Aliases/notes are
 key-protected, persist per sensor/address/type and do not follow address rotation.
@@ -147,6 +147,6 @@ and company IDs are not evidence of physical identity or precise location.
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/BLE.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/docs/BLE.md).
 
 Previous: [Wi-Fi monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Wi-Fi-Monitoring) · Section: [User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide) · Next: [BLE explorer and readable labels](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer)

@@ -9,10 +9,9 @@ WiFi Sentinel is a passive wireless observation product built around an
 Wi-Fi management frames and optional Bluetooth Low Energy advertisements, stores
 local evidence and alerts, and provides a browser dashboard.
 
-This wiki documents **Release 1.2 / v1.2.0**, plus the explicitly marked
-post-v1.2 **BLE explorer and RSSI curve** enhancements for #28/#29. These additions
-are implemented in the updated collector/dashboard but are not in the original
-v1.2.0 source archive. The tested sensor is ESP32-C6 QFN40
+This wiki documents **Release 1.3 / v1.3.0**, including the BLE explorer,
+RSSI curve, full-width dashboard, System/Purge and automatic retention. The
+collector/dashboard is v1.3.0; unchanged C6 firmware remains v1.2.0. The tested sensor is ESP32-C6 QFN40
 revision v0.0, connected by native USB Serial/JTAG to a Raspberry Pi 4 Model B
 Rev 1.2. Its exact commercial PCB/antenna remains unidentified. The C6 monitors
 2.4 GHz Wi-Fi only; the separate C5/5 GHz code path remains unvalidated.
@@ -35,11 +34,11 @@ Rev 1.2. Its exact commercial PCB/antenna remains unidentified. The C6 monitors
 | Wi-Fi | Fixed-channel management-frame metadata, sampled beacons/probe responses, authentication/association and disconnect observations |
 | BLE | Optional passive legacy LE 1M advertisements, names, services, manufacturer/service data and raw advertising bytes |
 | Alerts | Wi-Fi burst thresholds, protected-SSID/untrusted-BSSID heuristics and optional exact BLE match rules |
-| Dashboard | **Overview → Alerts → Reporting → Devices → BLE**, plus Configuration and Status dialogs |
-| Storage | Local SQLite, scheduled retention, independent BLE caps and bounded BLE caches |
+| Dashboard | **Overview → Alerts → Reporting → Devices → BLE**, plus Configuration, System and Status dialogs |
+| Storage | Local SQLite, configurable automatic retention, independent BLE caps and previewed one-time Purge |
 | Device details | Evidence-based Wi-Fi roles, clickable addresses, vendor registration and privacy-aware BLE details |
-| Post-v1.2 BLE explorer | Readable SIG company/service labels, protected aliases/notes and search/filter/sort controls |
-| Post-v1.2 RSSI curve | Per-identity model/reference controls, raw/median estimates and explicit approximate/uncalibrated labels |
+| Release 1.3 BLE explorer | Readable SIG company/service labels, protected aliases/notes and search/filter/sort controls |
+| Release 1.3 RSSI curve | Per-identity model/reference controls, raw/median estimates and explicit approximate/uncalibrated labels |
 
 The sensor reports through **USB**, so it does not need to join the monitored
 Wi-Fi network. The Pi can serve the dashboard over Ethernet while the USB sensor
@@ -88,6 +87,7 @@ you need. Read [Security and privacy](https://github.com/PurpleSentinel/WiFi-Sen
 
 - [Health, retention and troubleshooting](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations-Runbook)
 - [Upgrades and releases](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Upgrades-and-Releases)
+- [Release 1.3 notes](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Release-1.3)
 - [Security and privacy](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Security-and-Privacy)
 
 ### [Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference)
@@ -106,7 +106,7 @@ you need. Read [Security and privacy](https://github.com/PurpleSentinel/WiFi-Sen
 
 ## Project links
 
-[Repository](https://github.com/PurpleSentinel/WiFi-Sentinel) · [Release 1.2](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.2.0) · [Issues](https://github.com/PurpleSentinel/WiFi-Sentinel/issues)
+[Repository](https://github.com/PurpleSentinel/WiFi-Sentinel) · [Release 1.3](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.3.0) · [Issues](https://github.com/PurpleSentinel/WiFi-Sentinel/issues)
 
 ## System health and storage
 

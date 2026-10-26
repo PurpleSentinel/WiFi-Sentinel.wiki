@@ -62,6 +62,6 @@ not a physical accuracy claim derived from those identifier registries.
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/REFERENCES.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/docs/REFERENCES.md).
 
 Previous: [Contributing and testing](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Contributing) · Section: [Development](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Development) · Next: [Vendor data provenance](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Vendor-Data)

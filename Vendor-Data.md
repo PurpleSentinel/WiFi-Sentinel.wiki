@@ -42,6 +42,6 @@ checksums. See [explorer provenance](https://github.com/PurpleSentinel/WiFi-Sent
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/collector/wids/data/README.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/collector/wids/data/README.md).
 
 Previous: [Upstream references](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Upstream-References) · Section: [Development](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Development)

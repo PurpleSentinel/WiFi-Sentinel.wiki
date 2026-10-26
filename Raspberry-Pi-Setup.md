@@ -16,7 +16,7 @@ sudo apt install -y python3 python3-venv python3-pip git
 Transfer the ZIP to the Pi or clone your GitHub repository:
 
 ```bash
-git clone --branch v1.2.0 https://github.com/PurpleSentinel/WiFi-Sentinel.git wifi-sentinel
+git clone --branch v1.3.0 https://github.com/PurpleSentinel/WiFi-Sentinel.git wifi-sentinel
 cd wifi-sentinel/collector
 python3 -m venv .venv
 source .venv/bin/activate
@@ -130,7 +130,7 @@ and [operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations
 
 ## Collector-side BLE explorer additions
 
-Post-v1.2 identification/layout and RSSI-curve enhancements require an updated
+Release 1.3 identification/layout and RSSI-curve enhancements require the 1.3
 collector/dashboard, not a new sensor image or host Bluetooth stack. Preserve
 the current USB device, Wi-Fi channel and Pi network configuration. Review
 [BLE explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Explorer) and [approximate ranging](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-RSSI-Ranging).
@@ -138,6 +138,6 @@ No physical calibration accuracy or new RF capability is implied.
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/RASPBERRY_PI.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/docs/RASPBERRY_PI.md).
 
 Previous: [Hardware and coverage](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Hardware) · Section: [Getting started](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Getting-Started) · Next: [Fedora development setup](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Fedora-Setup)

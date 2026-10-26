@@ -6,13 +6,15 @@
 
 | Release | Main additions |
 |---|---|
+| [1.3 / v1.3.0](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.3.0) | BLE explorer/curve, dashboard layout, System, Purge and automatic retention |
 | [1.2 / v1.2.0](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.2.0) | Passive BLE, dedicated BLE tab, runtime controls, optional matches and bounded BLE storage |
 | [1.1 / v1.1.0](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.1.0) | Idle retention, lossless SSIDs, recurring protected-SSID alerts and per-AP sampling |
 | [1.0 / v1.0.0](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.0.0) | Initial released Wi-Fi monitoring/dashboard feature set |
 
-GitHub releases provide source archives. Release 1.2 does not attach a compiled
-firmware binary; build for the verified target. Publishing a release does not
-restart a collector or reflash installed hardware.
+GitHub releases provide source archives. Release 1.3 does not attach a compiled
+firmware binary; its C6 firmware source is unchanged from v1.2.0. Publishing
+a release does not restart a collector or reflash installed hardware. See
+[Release 1.3 notes](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Release-1.3).
 
 ## Before upgrading
 
@@ -24,19 +26,16 @@ and old SSIDs may lack raw bytes; upgrades do not invent missing evidence.
 
 ## Upgrade order
 
-1. Read release notes and [Validation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Validation).
-2. Stop the collector and update/install its Python package first.
-3. Build firmware with ESP-IDF 5.5.4 and the verified C6 target.
-4. Flash the complete image set: bootloader, enlarged app partition table and
-   application. Preserve NVS; do not flash the unrelated USB device.
-5. Restart the collector, check health/serial state and fresh Wi-Fi observations.
-6. Confirm saved BLE state or enable it deliberately; inspect Status and BLE.
-7. Confirm channel, sampling, retention and alerts still match your intent.
+For v1.2.0 → v1.3.0, back up the database and local settings/key, stop the
+collector, update the Python collector/dashboard, then restart it. No firmware
+flash is needed. On startup, the existing automatic retention policy can delete
+already expired rows. Check **Configuration → Retention** and **System** after
+restart. Read the [Release 1.3 notes](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Release-1.3) for exact steps.
 
-The BLE large single-app layout keeps NVS at 0x9000 and app at 0x10000. Do not
-assume an app-only flash will fit an older layout. No authenticated OTA workflow
-or universal downgrade migration is supplied. Test restoration/downgrade against
-backups and matching firmware/protocol/schema before relying on it.
+Earlier upgrades that introduce BLE firmware need the complete ESP-IDF image set
+and verified C6 target; preserve NVS and avoid the unrelated USB device. The BLE
+single-app layout keeps NVS at 0x9000 and app at 0x10000. No authenticated OTA or
+universal downgrade migration is supplied. Test restoration against backups.
 
 ## After upgrading
 

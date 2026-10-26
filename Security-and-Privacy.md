@@ -87,7 +87,7 @@ See [BLE explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Expl
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/SECURITY.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/SECURITY.md).
 
 Previous: [Upgrades and releases](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Upgrades-and-Releases) · Section: [Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations)
 

@@ -73,7 +73,7 @@ Hidden zero-length SSIDs are not treated as protected named networks. Older
 stored/sanitized SSIDs cannot be reconstructed retroactively.
 
 While the web service is running, a dedicated worker attempts retention cleanup
-every 60 seconds even without sensor traffic. See [Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations-Runbook)
+on the configured interval (default 60 seconds) even without sensor traffic. See [Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations-Runbook)
 for timing, failure handling and shutdown behavior.
 
 Saved values live beside the database, using the database stem with suffix
@@ -182,7 +182,7 @@ or make range estimates physically accurate. See [ranging controls](https://gith
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/CONFIGURATION.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/docs/CONFIGURATION.md).
 
 Section: [Configuration](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Configuration) · Next: [Configuration recipes](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Configuration-Recipes)
 
@@ -191,8 +191,7 @@ Section: [Configuration](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Co
 BLE summary and advertiser-list numbers use a rolling one-hour reporting window.
 This is separate from `WIDS_BLE_RETENTION_DAYS`: shortening the displayed window
 does not delete stored observations or reset sensor counters, aliases or notes.
-Wi-Fi views retain their 24-hour reporting window. This update adds no new
-configuration setting and does not change the existing retention controls.
+Wi-Fi views retain their 24-hour reporting window. The one-hour display window does not alter automatic retention controls.
 
 ## Retention-age purge
 

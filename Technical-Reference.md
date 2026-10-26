@@ -5,7 +5,7 @@
 These pages describe how the sensor, USB protocol, ingestion pipeline, SQLite
 store and dashboard fit together. They also separate demonstrated behavior from
 prototype limits and future work. The protocol stays at WIDS v1 even though the
-product release is v1.2.0; these are different version numbers.
+product release is v1.3.0; these are different version numbers.
 
 ## Subpages
 

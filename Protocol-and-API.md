@@ -162,7 +162,7 @@ and `/api/frames` remain Wi-Fi-only. Observation records include decoded
 `payload_hex`. BLE device summaries add first/last seen and observation counts;
 these are retained advertisement/address counts, not unique physical devices.
 
-## BLE explorer APIs (post-v1.2)
+## BLE explorer APIs (included in v1.3.0)
 
 - `GET /api/ble/devices?limit=200&query=...&address_type=all&alert_only=false&sort=recent`:
   `query` up to 200 characters searches labels/notes, addresses/sensors, service
@@ -188,7 +188,7 @@ on the selected identity's samples; it adds no RF commands or ranging API.
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/PROTOCOL.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/docs/PROTOCOL.md).
 
 Previous: [Architecture and data flow](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Architecture) · Section: [Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference) · Next: [Validation and known limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Validation)
 

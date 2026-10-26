@@ -4,7 +4,7 @@
 
 ## Current release evidence
 
-Release 1.2 was prepared after **118 collector tests** and **six browser checks**
+Release 1.3 was prepared after **152 collector tests** and **13 browser checks**. Release 1.2 had **118 collector tests** and **six browser checks**
 passed. C6 firmware build/flash, passive BLE reception, the dedicated BLE tab,
 runtime controls and reboot persistence were exercised. Controlled known-device
 identity verification and longer RF soak testing remain outstanding.
@@ -318,7 +318,7 @@ parser/storage, and relative Markdown file links and changed-file checksums were
 verified. Documentation describes controlled-device and extended-advertisement
 validation as outstanding rather than claiming those tests passed.
 
-## Issues #28/#29 — BLE explorer and RSSI curve (post-v1.2)
+## Issues #28/#29 — BLE explorer and RSSI curve (included in v1.3.0)
 
 - **123 collector tests** and **seven browser checks** pass. The new coverage
   exercises SIG company/service name decoding, unknown identifiers, label
@@ -349,11 +349,11 @@ validation as outstanding rather than claiming those tests passed.
   possibly filtered/deduplicated samples, not an exhaustive RSSI stream.
 - Updated repository docs and hierarchical wiki cover the explorer, alias privacy,
   registry provenance/maintenance, browser-session model controls and calibration
-  limits. These are post-v1.2 enhancements, not content in its original archive.
+  limits. These enhancements are included in v1.3.0, not the original v1.2.0 archive.
 
 ---
 
-Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/VALIDATION.md). Post-v1.2 enhancements are marked separately.
+Current source reference: [Release 1.3 document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.3.0/docs/VALIDATION.md).
 
 Previous: [USB protocol and HTTP API](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Protocol-and-API) · Section: [Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference) · Next: [Roadmap](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Roadmap)
 

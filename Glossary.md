@@ -16,7 +16,7 @@
 | AD data | BLE advertisement structures containing names, UUIDs and manufacturer/service fields |
 | NVS | On-sensor nonvolatile storage for effective sensor settings |
 | PMF / Protected bit | Wi-Fi management protection indication; this observer does not verify cryptographic integrity |
-| WIDS v1 | USB event/command protocol version, distinct from product release v1.2.0 |
+| WIDS v1 | USB event/command protocol version, distinct from product release v1.3.0 |
 | Retention | Time-based removal of stored evidence; BLE also has per-table record caps |
 | Cooldown | Minimum interval before another matching observation may alert within retained cache state |
 | Sample factor N | First Wi-Fi advertisement reports immediately, then one per N further observations per identity/type |
