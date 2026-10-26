@@ -90,7 +90,7 @@ not every advertisement transmitted in the area.
 
 ## Dashboard and interpretation
 
-- **BLE**, immediately after **Devices**, contains the 24-hour BLE observation
+- **BLE**, immediately after **Devices**, contains the one-hour BLE observation
   count, up to 200 advertiser summaries grouped by sensor/address/type, and the
   latest 100 retained BLE advertisements. Devices and Reporting contain Wi-Fi
   observations; BLE data is fetched only while its tab is active.
