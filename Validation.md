@@ -356,3 +356,9 @@ validation as outstanding rather than claiming those tests passed.
 Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/VALIDATION.md). Post-v1.2 enhancements are marked separately.
 
 Previous: [USB protocol and HTTP API](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Protocol-and-API) · Section: [Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference) · Next: [Roadmap](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Roadmap)
+
+## Retention-age purge
+
+**System → Purge** opens a separate one-time deletion workflow. It previews selected categories and UTC cutoffs, requires the configuration key and typed confirmation, and reports batch progress. Preview is read-only; deletion is permanent. See [Data purge: controls, API, backup and recovery](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Data-Purge).
+
+Purge validation on the Raspberry Pi 4 used an isolated 100,000-row database: preview 0.058 s, purge 6.322 s, 202 concurrent frames preserved, maximum measured ingest call 0.020 s. These are fixture measurements, not guarantees. Production verification uses preview only.

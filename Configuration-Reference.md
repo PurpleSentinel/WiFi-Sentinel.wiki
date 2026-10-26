@@ -193,3 +193,7 @@ This is separate from `WIDS_BLE_RETENTION_DAYS`: shortening the displayed window
 does not delete stored observations or reset sensor counters, aliases or notes.
 Wi-Fi views retain their 24-hour reporting window. This update adds no new
 configuration setting and does not change the existing retention controls.
+
+## Retention-age purge
+
+**System → Purge** opens a separate one-time deletion workflow. It previews selected categories and UTC cutoffs, requires the configuration key and typed confirmation, and reports batch progress. Preview is read-only; deletion is permanent. See [Data purge: controls, API, backup and recovery](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Data-Purge).

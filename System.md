@@ -93,7 +93,10 @@ dashboard on a trusted LAN or protect it through an authenticated TLS proxy;
 configuration write keys do not protect read endpoints.
 
 If a read fails, retry and check host permissions and storage through your normal
-administration tools. System has no maintenance controls and makes no Wi-Fi or
-USB configuration changes. First CPU sample being unavailable is expected.
+administration tools. Metrics refresh is read-only. A separate [Purge](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Data-Purge) action provides confirmed historical deletion without Wi-Fi or USB configuration changes. First CPU sample being unavailable is expected.
 
 Previous: [Dashboard](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Dashboard) · Next: [Operations runbook](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations-Runbook)
+
+## Purge history
+
+Choose **Purge** inside System for the [configurable age-based workflow](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Data-Purge), including preview, permanent-deletion confirmation and batch cancellation.
