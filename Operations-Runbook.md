@@ -134,3 +134,13 @@ failure. Confirm calibration assumptions and read [ranging limits](https://githu
 Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/OPERATIONS.md). Post-v1.2 enhancements are marked separately.
 
 Section: [Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations) · Next: [Upgrades and releases](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Upgrades-and-Releases)
+
+## BLE hourly display versus retention
+
+The BLE cards and advertiser list show a rolling last hour, not a counter that
+resets at the top of the hour or when the collector restarts. An advertiser can
+leave this view after an hour without a new retained report while its raw
+history remains in SQLite. The latest retained reports are still available for
+inspection. Configured BLE retention and record caps continue independently.
+Wi-Fi/shared daily summaries and legacy daily BLE API fields remain unchanged.
+Reload the browser after upgrading to load the new hourly labels and API reads.
