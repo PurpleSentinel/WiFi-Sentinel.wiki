@@ -6,14 +6,16 @@
 
 | Release | Main additions |
 |---|---|
+| [1.3.1 / v1.3.1](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.3.1) | Experimental security scope notice and collector version metadata |
 | [1.3 / v1.3.0](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.3.0) | BLE explorer/curve, dashboard layout, System, Purge and automatic retention |
 | [1.2 / v1.2.0](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.2.0) | Passive BLE, dedicated BLE tab, runtime controls, optional matches and bounded BLE storage |
 | [1.1 / v1.1.0](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.1.0) | Idle retention, lossless SSIDs, recurring protected-SSID alerts and per-AP sampling |
 | [1.0 / v1.0.0](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.0.0) | Initial released Wi-Fi monitoring/dashboard feature set |
 
-GitHub releases provide source archives. Release 1.3 does not attach a compiled
+GitHub releases provide source archives. Release 1.3.1 does not attach a compiled
 firmware binary; its C6 firmware source is unchanged from v1.2.0. Publishing
 a release does not restart a collector or reflash installed hardware. See
+[Release 1.3.1 notes](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Release-1.3.1) and
 [Release 1.3 notes](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Release-1.3).
 
 ## Before upgrading

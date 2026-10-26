@@ -24,6 +24,7 @@
 - **[Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations)**
   - [Health, retention and troubleshooting](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations-Runbook)
   - [Upgrades and releases](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Upgrades-and-Releases)
+  - [Release 1.3.1 notes](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Release-1.3.1)
   - [Release 1.3 notes](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Release-1.3)
   - [Security and privacy](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Security-and-Privacy)
 - **[Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference)**
