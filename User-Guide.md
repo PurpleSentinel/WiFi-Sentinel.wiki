@@ -4,7 +4,7 @@
 
 Use this section to understand what you are seeing and how to investigate it.
 Overview summarizes Wi-Fi activity and shared alerts. Reporting and Devices are
-Wi-Fi views; BLE has its own tab to the right of Devices. Configuration and
+Wi-Fi views; BLE has its own tab to the right of Devices. Configuration, System and
 Status are available from every tab. Counts are filtered observations, not exact
 inventories or proof of an attack.
 
@@ -22,3 +22,7 @@ inventories or proof of an attack.
 ## Related sections
 
 [Getting started](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Getting-Started) · [Configuration](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Configuration) · [Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations) · [Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference) · [Development](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Development)
+
+## System health and storage
+
+The **System** toolbar button between Configuration and Status shows host resources, collector uptime and read-only capture/vendor database metrics. Reads are unauthenticated, SQL snapshots are cached for 15 seconds, and Pause stops automatic refreshes. See [System health, API, metric definitions and limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/System).

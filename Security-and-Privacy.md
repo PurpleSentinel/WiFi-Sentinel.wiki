@@ -90,3 +90,7 @@ See [BLE explorer](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Expl
 Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/SECURITY.md). Post-v1.2 enhancements are marked separately.
 
 Previous: [Upgrades and releases](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Upgrades-and-Releases) · Section: [Operations](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Operations)
+
+## System health and storage
+
+The **System** toolbar button between Configuration and Status shows host resources, collector uptime and read-only capture/vendor database metrics. Reads are unauthenticated, SQL snapshots are cached for 15 seconds, and Pause stops automatic refreshes. See [System health, API, metric definitions and limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/System).

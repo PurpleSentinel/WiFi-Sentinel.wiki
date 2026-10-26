@@ -107,3 +107,7 @@ you need. Read [Security and privacy](https://github.com/PurpleSentinel/WiFi-Sen
 ## Project links
 
 [Repository](https://github.com/PurpleSentinel/WiFi-Sentinel) · [Release 1.2](https://github.com/PurpleSentinel/WiFi-Sentinel/releases/tag/v1.2.0) · [Issues](https://github.com/PurpleSentinel/WiFi-Sentinel/issues)
+
+## System health and storage
+
+The **System** toolbar button between Configuration and Status shows host resources, collector uptime and read-only capture/vendor database metrics. Reads are unauthenticated, SQL snapshots are cached for 15 seconds, and Pause stops automatic refreshes. See [System health, API, metric definitions and limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/System).

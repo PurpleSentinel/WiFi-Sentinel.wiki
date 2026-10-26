@@ -7,6 +7,7 @@
   - [Fedora development setup](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Fedora-Setup)
   - [Build and flash firmware](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Firmware)
 - **[User guide](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/User-Guide)**
+  - [System health and databases](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/System)
   - [Dashboard and navigation](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Dashboard)
   - [Wi-Fi monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Wi-Fi-Monitoring)
   - [Bluetooth Low Energy monitoring](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/BLE-Monitoring)

@@ -199,3 +199,7 @@ resolve them. No history is deleted or manually reset. Raw retained observations
 operator labels and configured retention remain intact; Wi-Fi reporting stays
 on its existing 24-hour window. Reload the browser page after upgrading to see
 the 1h labels.
+
+## System health and storage
+
+The **System** toolbar button between Configuration and Status shows host resources, collector uptime and read-only capture/vendor database metrics. Reads are unauthenticated, SQL snapshots are cached for 15 seconds, and Pause stops automatic refreshes. See [System health, API, metric definitions and limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/System).

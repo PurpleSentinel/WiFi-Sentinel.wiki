@@ -204,3 +204,7 @@ totals retain their 24-hour window.
 `total_identities` drawn from the last hour. The selected advertiser's
 `observation_count`/`window_hours` use the same rolling-hour window, while its
 latest 100 retained raw observations remain inspectable beyond that hour.
+
+## System health and storage
+
+The **System** toolbar button between Configuration and Status shows host resources, collector uptime and read-only capture/vendor database metrics. Reads are unauthenticated, SQL snapshots are cached for 15 seconds, and Pause stops automatic refreshes. See [System health, API, metric definitions and limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/System).

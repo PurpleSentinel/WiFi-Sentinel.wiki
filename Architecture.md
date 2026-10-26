@@ -126,3 +126,7 @@ changes or active ranging are introduced. See [explorer](https://github.com/Purp
 Base reference: [Release 1.2 source document](https://github.com/PurpleSentinel/WiFi-Sentinel/blob/v1.2.0/docs/ARCHITECTURE.md). Post-v1.2 enhancements are marked separately.
 
 Section: [Technical reference](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Technical-Reference) · Next: [USB protocol and HTTP API](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Protocol-and-API)
+
+## System health and storage
+
+The **System** toolbar button between Configuration and Status shows host resources, collector uptime and read-only capture/vendor database metrics. Reads are unauthenticated, SQL snapshots are cached for 15 seconds, and Pause stops automatic refreshes. See [System health, API, metric definitions and limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/System).

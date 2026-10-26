@@ -144,3 +144,7 @@ history remains in SQLite. The latest retained reports are still available for
 inspection. Configured BLE retention and record caps continue independently.
 Wi-Fi/shared daily summaries and legacy daily BLE API fields remain unchanged.
 Reload the browser after upgrading to load the new hourly labels and API reads.
+
+## System health and storage
+
+The **System** toolbar button between Configuration and Status shows host resources, collector uptime and read-only capture/vendor database metrics. Reads are unauthenticated, SQL snapshots are cached for 15 seconds, and Pause stops automatic refreshes. See [System health, API, metric definitions and limits](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/System).
