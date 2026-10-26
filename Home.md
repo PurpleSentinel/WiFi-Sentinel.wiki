@@ -2,6 +2,8 @@
 
 # WiFi Sentinel product wiki
 
+> **Experimental project:** WiFi Sentinel exists to explore and understand the ESP32-C6 and its Wi-Fi/BLE capabilities. It is not a production-capable security solution and does not conform to expected secure design practices. Do not rely on it as your sole security monitor or expose its dashboard/API to untrusted networks. See [Security and privacy](https://github.com/PurpleSentinel/WiFi-Sentinel/wiki/Security-and-Privacy) for known limitations.
+
 Welcome to the WiFi-Sentinel wiki!
 
 WiFi Sentinel is a passive wireless observation product built around an
